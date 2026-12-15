@@ -1,7 +1,7 @@
 # Tanks 3D
 This is the Assets folder for my Tanks 3D Unity game.
 
-The game can be played via this link: [https://viper1618.itch.io/tanks-3d]([url](https://viper1618.itch.io/tanks-3d))
+The game can be played via this link: [https://viper1618.itch.io/tanks-3d](https://viper1618.itch.io/tanks-3d)
 
 ## About
 3 different campaigns with unique levels were handcrafted. All textures and models were also handcrafted using Blender, making use of procedural shaders.
